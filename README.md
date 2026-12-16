@@ -72,6 +72,5 @@ From the logs in `results/` (large model, CPU):
 - `tokenizer.py`, `bpe_tokenizer.py` - word and BPE tokenizers
 - `train.py`, `specialize.py` - training stages
 - `generate.py`, `evaluate.py`, `benchmarks.py` - generation and evaluation
-- `experiments.py` - list of ablation experiments
 - `demo_lifecycle.py`, `interface.py` - demos
 - `results/` - training logs and loss curves
