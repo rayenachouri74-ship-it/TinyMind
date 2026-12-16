@@ -1,0 +1,18 @@
++ python3 specialize.py --field code --base checkpoints/large_teen.pt --config large --tokenizer bpe --vocab bpe_vocab.json --epochs 1 --steps_per_epoch 100 --out checkpoints/large_adult_code.pt
+base: checkpoints/large_teen.pt
+adult code epoch 1 avg loss: 0.0836
+saved adult checkpoint: checkpoints/large_adult_code.pt
++ python3 specialize.py --field science --base checkpoints/large_teen.pt --config large --tokenizer bpe --vocab bpe_vocab.json --epochs 1 --steps_per_epoch 100 --out checkpoints/large_adult_science.pt
+base: checkpoints/large_teen.pt
+adult science epoch 1 avg loss: 0.4816
+saved adult checkpoint: checkpoints/large_adult_science.pt
++ python3 specialize.py --field stories --base checkpoints/large_teen.pt --config large --tokenizer bpe --vocab bpe_vocab.json --epochs 1 --steps_per_epoch 100 --out checkpoints/large_adult_stories.pt
+base: checkpoints/large_teen.pt
+adult stories epoch 1 avg loss: 0.3912
+saved adult checkpoint: checkpoints/large_adult_stories.pt
++ echo '=== LARGE SPECIALIZATION DONE ==='
+=== LARGE SPECIALIZATION DONE ===
++ ls -lh checkpoints/large_adult_code.pt checkpoints/large_adult_science.pt checkpoints/large_adult_stories.pt
+-rw-rw---- 1 root nogroup 22M Oct 23 18:27 checkpoints/large_adult_code.pt
+-rw-rw---- 1 root nogroup 22M Oct 23 18:35 checkpoints/large_adult_science.pt
+-rw-rw---- 1 root nogroup 22M Oct 23 18:43 checkpoints/large_adult_stories.pt
