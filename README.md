@@ -102,7 +102,7 @@ From the logs in `results/` (large model, CPU):
 | Adult code / science / stories, own field | 0.0836 / 0.4816 / 0.3912 | 0.0169 / 0.0625 / 0.0561 |
 | Adult code / science / stories, on TinyStories | - | 6.8930 / 7.0287 / 6.3726 |
 
-What this shows, honestly:
+What this shows:
 
 - Forgetting attention gave no clear benefit at this scale. The
   baseline without forgetting was slightly better (3.6518 vs 3.6833),
